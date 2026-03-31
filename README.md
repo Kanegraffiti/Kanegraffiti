@@ -1,7 +1,7 @@
 <h1 align="center" style="color:#fafafa;">🌑 Kelechi Annabelle Nwankwo</h1>
 <p align="center">
   <em><strong>aka Kanegraffiti</strong><br>
-  Open Source Enthusiast • Technical Writer • Dev from the Shadows • Queen of Docs & Debugs</em>
+  Termux Enthusiast • Technical Writer • Dev from the Shadows • Queen of Docs & Debugs</em>
 </p>
 
 <p align="center">
