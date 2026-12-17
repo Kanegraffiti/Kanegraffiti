@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/followers/Kanegraffiti?style=social" alt="GitHub Followers">
   <img src="https://img.shields.io/github/stars/Kanegraffiti?style=social" alt="GitHub Stars">
-  <img src="https://img.shields.io/badge/Blog-Tales_from_Terminals-9c27b0?style=flat-square&logo=blogger&logoColor=white" alt="Blog">
+  <a href="https://talesfromterminals.blogspot.com/"><img src="https://img.shields.io/badge/Blog-Tales_from_Terminals-9c27b0?style=flat-square&logo=blogger&logoColor=white" alt="Blog: Tales from Terminals"></a>
   <a href="https://kelechiannabellenwankwo.com"><img src="https://img.shields.io/badge/Website-kelechiannabellenwankwo.com-ff6f00?style=flat-square" alt="Website: kelechiannabellenwankwo.com"></a>
 </p>
 
